@@ -1,35 +1,32 @@
-# Gradle files
+# Arquivos de compilação Android
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+*.jar
+*.war
+*.ear
+
+# Arquivos do Dalvik VM
+*.bin
+
+# Gradle e IDE
 .gradle/
 build/
-.kotlin/
-
-# Local configuration file (sdk path, etc)
+**/build/
 local.properties
-
-# Log/OS Files
-*.log
-
-# Android Studio generated files and folders
-captures/
-.externalNativeBuild/
-.cxx/
-*.aab
-*.apk
-output-metadata.json
-
-# IntelliJ
 *.iml
 .idea/
-misc.xml
-deploymentTargetDropDown.xml
-render.experimental.xml
+.DS_Store
 
-# Keystore files
+# Modelos locais pesados (não subir no Git)
+*.gguf
+*.task
+*.litertlm
+*.tflite
+
+# Chaves e segredos
 *.jks
 *.keystore
-
-# Google Services (e.g. APIs or Firebase)
-google-services.json
-
-# Android Profiling
-*.hprof
+*.env
